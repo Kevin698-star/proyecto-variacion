@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.0
+scikit-image>=0.22     # solo referencia independiente para MSE/PSNR en las pruebas
+numba>=0.59            # OPCIONAL: acelera los mismos bucles; el proyecto funciona sin él
